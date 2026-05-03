@@ -1,66 +1,50 @@
-# 👋 Olá, me chamo **Ivison Filho**  
-## 🚀 Bem-vindo(a) ao meu perfil no GitHub  
+# 👋 Olá, me chamo **Ivison Filho**
 
-🎓 Atualmente curso **Bacharelado em Engenharia de Software** no **IMD/UFRN**.  
-Finalizei o **Bacharelado em Tecnologia da Informação** e estou no **segundo ciclo** da nova graduação.  
+## 🚀 Backend Developer | Java & Spring
 
-Sou um desenvolvedor em formação com foco em **Back-end Development** e **Arquitetura de Software**.  
-Tenho interesse em **Java + Spring Framework**, **programação reativa com WebFlux** e **princípios SOLID**, aplicando boas práticas na estruturação de sistemas modulares e de fácil manutenção.  
+🎓 Bacharel em **Tecnologia da Informação** e atualmente cursando **Engenharia de Software (IMD/UFRN)**.
 
----
+Sou desenvolvedor com foco em **Back-end e Arquitetura de Software**, com experiência prática na construção de **APIs e sistemas distribuídos** utilizando **Java e Spring**.
 
-### 🧩 Sobre mim
-Sou movido por entender **como sistemas se estruturam e escalam**.  
-Meu foco atual é em **back-end Java com arquitetura limpa**, aplicando conceitos de **camadas**, **responsabilidade única** e **boas práticas de engenharia**.  
-Acredito que **qualidade de software começa na arquitetura** — e que um bom código reflete um bom design.  
+Tenho atuado com **microsserviços, programação reativa (WebFlux)** e **análise de desempenho com testes de carga**, aplicando boas práticas de engenharia para construir sistemas escaláveis e resilientes.
 
 ---
 
-### 💻 Tecnologias & Ferramentas
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring WebFlux](https://img.shields.io/badge/Spring_WebFlux-00A98F?style=for-the-badge&logo=spring&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+## 🧩 Experiência Técnica
+
+- Desenvolvimento de **APIs REST e GraphQL**
+- Arquitetura de **microsserviços com Spring Cloud**
+- Programação **imperativa vs reativa (WebFlux)**
+- Implementação de **API Gateway, Service Discovery e Config Server**
+- Aplicação de **padrões de resiliência** (ex: Circuit Breaker)
+- **Testes de carga** e análise de desempenho (throughput, latência, capacidade)
+- Estruturação de sistemas com **Clean Architecture e SOLID**
 
 ---
 
-### 🧠 Foco Técnico e Arquitetural
-Atualmente, venho aprofundando meus estudos em **engenharia de software moderna**, com ênfase em:
-- **Design em camadas**: `Controller`, `Service`, `Repository`, `DTOs`, `Exceptions`
-- **Princípios SOLID** e **Clean Architecture**
-- **Programação reativa** com **Spring WebFlux**
-- **Boas práticas de versionamento e modularização**
-- **Repositórios Spring Data JPA e persistência de dados**
+## 💻 Stack Principal
+
+`Java` • `Spring Boot` • `Spring WebFlux` • `Spring Cloud` • `Microservices` • `REST` • `GraphQL` • `JPA/Hibernate` • `JMeter`
 
 ---
 
-### 📘 Atualmente estudando
-- ☕ **Java + Spring Boot (Core e Data)**  
-- ⚙️ **Spring WebFlux e programação reativa**  
-- 🧱 **SOLID e Clean Architecture**  
-- 🧩 **Estrutura de camadas e padrões de projeto**  
-- 🧪 **Boas práticas de testes e versionamento**
+## 🌐 Projetos
 
----
-
-### 🌐 Projeto Atual
 | Projeto | Descrição | Tecnologias |
 |----------|------------|--------------|
-| 💡 [**IEEE Computer Society - Subsite**](https://ieee-cs-sub.vercel.app/) | Site desenvolvido para o ramo estudantil IEEE-CS, com foco em desempenho, responsividade e integração moderna. | JavaScript, Next.js, Vercel, TailwindCSS |
+| 💡 [**IEEE Computer Society - Subsite**](https://ieee-cs-sub.vercel.app/) | Site com foco em desempenho, responsividade e boas práticas modernas de frontend. | JavaScript, Next.js, Vercel, TailwindCSS |
+| 🧠 [**Projeto Acori (LLM API)**](https://github.com/IvisonFilho/api_projeto_cori) | API backend com integração a LLM para geração de respostas, persistência de dados e estruturação REST. | Python, FastAPI, SQLAlchemy, SQLite, Gemini API |
+| 🛠️ [**Helpdesk (Spring MVC)**](https://github.com/IvisonFilho/microservices-architecture-mvc) | Sistema distribuído com microsserviços utilizando modelo imperativo, incluindo API Gateway, Eureka e testes de carga para análise de desempenho. | Java, Spring MVC, Spring Cloud, REST, JMeter |
+| ⚡ [**Helpdesk (WebFlux - Reativo)**](https://github.com/IvisonFilho/microservices-architecture-reactive) | Versão reativa com processamento não bloqueante, GraphQL, resiliência e análise de capacidade do sistema. | Java, Spring WebFlux, Microservices, GraphQL, JMeter |
+| 🏥 [**Sistema de Gestão Hospitalar**](https://github.com/FilipeAlves05/Sistema-de-Gestao-Hospitalar) | Sistema web completo com múltiplas entidades, CRUD, autenticação, regras de negócio e documentação da API. | Java, Spring Boot, JPA, REST, Swagger |
+| 📱 [**App Hub (Kotlin)**](https://github.com/IvisonFilho/app-hub) | Aplicativo mobile com foco em organização e centralização de funcionalidades. | Kotlin, Android |
+| 💡 [**Projeto Iluminação (Embarcado)**](https://github.com/IvisonFilho/ProjetoIluminacao) | Sistema embarcado para controle de iluminação integrando hardware e software. | C/C++, Sistemas Embarcados |
 
 ---
 
-### 🧰 Stack Atual de Desenvolvimento
-`Java` • `Spring Boot` • `WebFlux` • `SOLID` • `Clean Architecture` • `Spring Data`
+## 📘 Atualmente evoluindo em
 
----
-
-### ⚡ Estatísticas GitHub
-<div align="center">
-  
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=IvisonFilho&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=IvisonFilho&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
+- Arquitetura de microsserviços e padrões de resiliência
+- Programação reativa e concorrência
+- Testes de carga e análise de desempenho
+- Boas práticas de design e organização de código
